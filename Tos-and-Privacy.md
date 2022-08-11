@@ -12,7 +12,7 @@ In compliance with Discord’s Terms of Service, the bot is not permitted for us
 
 ## Data
 
-We have the ability to use your user id and store it within our bot. This is used to store other information to you that the bot uses, such as amount of gold, Pickaxe, etc. At anytime you can request the removal of this data in our support server, https://discord.gg/g8Wn7jF5d9.
+We have the ability to use your user id, server id and store it within our bot. This is used to store other information to you that the bot uses, such as amount of gold, Pickaxe, etc. At anytime you can request the removal of this data in our support server, https://discord.gg/g8Wn7jF5d9.
 
 We reserve the right to update these terms at our own discretion, and without any notice. 
 
