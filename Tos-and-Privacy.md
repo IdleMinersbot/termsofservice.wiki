@@ -24,11 +24,11 @@ Some data of your account can be accessed by other users through discord command
 
 ## Storage of data
 
-Data is stored in a remote server directly where the bot is hosted. The server is secured to prevent external access, however no guarantee is provided for the unintentional or malicious breach of Data, nor are we the developers liable. In the event of an unauthorized Data access, users will be notified through the support server.
+Data is stored in a remote server directly where the bot is hosted. The server is secured to prevent external access, however no guarantee is provided for the unintentional or malicious breach of Data, nor are we the developers liable. In the event of an unauthorized Data access, users will be notified through the support server, https://discord.gg/g8Wn7jF5d9.
 
 ## User Rights
 
-If in disagreement, you can request removal of any data through the support server. You may also request to view your data through the server.
+If in disagreement, you can request removal of any data through the support server. You may also request to view your data through the server, https://discord.gg/g8Wn7jF5d9.
 
 ## Questions
 
