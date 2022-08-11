@@ -22,7 +22,7 @@ We reserve the right to update these terms at our own discretion, and without an
 
 Some data of your account can be accessed by other users through discord commands within the client. However, your ID is never and will never be shared, and only used by the developers in the scope of moderation. We will not share, rent, or sell any data with any third party, except where required by law or a Terms of Service agreement. By using this bot, you agree to the collection of your information in accordance with this privacy policy and applicable law. 
 
-## Storage of data
+## Storage of Data
 
 Data is stored in a remote server directly where the bot is hosted. The server is secured to prevent external access, however no guarantee is provided for the unintentional or malicious breach of Data, nor are we the developers liable. In the event of an unauthorized Data access, users will be notified through the support server, https://discord.gg/g8Wn7jF5d9.
 
@@ -32,5 +32,5 @@ If in disagreement, you can request removal of any data through the support serv
 
 ## Questions
 
-For any further questions or concerns, you may reach us through our support server.
+For any further questions or concerns, you may reach us through our support server, https://discord.gg/g8Wn7jF5d9.
 
